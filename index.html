@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eutaxia: find the files your Android phone can do without</title>
+<meta name="description" content="A free Android app that looks through your phone, explains what fills it in plain words, and holds what you delete for 30 days. Offline, in English, French and Arabic, open source.">
+<meta name="claude:search" content="Product page of Eutaxia, a free Android app that finds files a phone can do without. The real app runs in the page on a made-up phone, so visitors can scan, delete and bring files back. Blue stone tiles, a Greek key and letters built of squares.">
+<meta name="author" content="Mohammed Tahri">
+<meta name="theme-color" content="#050d20">
+<link rel="canonical" href="https://mt24learning.github.io/eutaxia/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MT24 Elenkosmos">
+<meta property="og:title" content="Eutaxia: what is filling your phone?">
+<meta property="og:description" content="A free, offline Android app that finds the files you can do without, explains them, and holds what you delete for 30 days. Try it on the page.">
+<meta property="og:url" content="https://mt24learning.github.io/eutaxia/">
+<meta property="og:image" content="https://mt24learning.github.io/eutaxia/site/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/icon.svg" type="image/svg+xml">
+<link rel="preload" href="app/src/main/assets/handjet-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site/elenkosmos.css">
+<link rel="stylesheet" href="site/page.css">
+<script type="module" src="site/page.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<nav class="elenkosmos arrive" aria-label="MT24 Elenkosmos">
+  <div class="wrap">
+    <a class="house" href="https://mt24elenkosmos.github.io/"><img src="site/elenkosmos.webp" width="720" height="100" alt="MT24 Elenkosmos"></a>
+    <div class="sky">
+    <svg viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 15Q50 -1 100 15"/><path class="lit" style="--here: 50%" d="M0 15Q50 -1 100 15"/></svg>
+    <ul>
+      <li><a href="https://mt24learning.github.io/knowledge-sprint-series/"><i></i>Learning</a></li>
+      <li><a href="https://mt24learning.github.io/knowledge-sprint-series/lab/"><i></i>Lab</a></li>
+      <li><a href="https://mt24elenkosmos.github.io/#apps" aria-current="true"><i></i>Apps</a></li>
+      <li><a href="https://mt24elenkosmos.github.io/signature/"><i></i>Signature</a></li>
+      <li><a href="https://mt24elenkosmos.github.io/ethos/"><i></i>Ethos</a></li>
+    </ul>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+<section class="hero">
+  <canvas id="ground" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h1 class="tiles">What is filling your phone?</h1>
+    <div class="lead">
+      <p>Eutaxia looks through your files and answers in plain words: what each one is, who put it there, and what happens if it goes. You decide. It works offline.</p>
+      <div class="actions"><a class="button first" href="download/Eutaxia-1.1.apk" download>Download for Android</a><a class="button" href="https://github.com/MT24Learning/eutaxia">Source code</a></div>
+    </div>
+    <figure>
+      <iframe src="demo/index.html" title="Eutaxia, running on a made-up phone" loading="lazy"></iframe>
+      <figcaption>This is the real app. The phone it is looking through is made up: open a group, delete it, and bring it back.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="answers" aria-labelledby="answers-name">
+  <div id="frieze" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 id="answers-name">Every file gets one of three answers</h2>
+  </div>
+  <div class="panels" role="group" aria-label="The three answers" tabindex="0">
+    <article class="safe">
+      <h3><i></i>Safe to delete</h3>
+      <p>Eutaxia ticks these for you. You will not miss them.</p>
+      <ul>
+        <li><b>Left by removed apps</b>If you install the app again, it starts fresh.</li>
+        <li><b>Old installers</b>The app stays and keeps working.</li>
+        <li><b>Temporary files</b>An app may open a little slower the first time.</li>
+        <li><b>Temporary files inside apps</b>Your accounts and chats stay.</li>
+        <li><b>Downloads that never finished</b>Nothing that you can open is lost.</li>
+        <li><b>Picture previews</b>Your photos stay. The gallery makes new previews when it needs them.</li>
+        <li><b>Files with nothing inside</b>Your real songs and pictures are not touched.</li>
+        <li><b>Old reports by apps</b>Nothing changes for you.</li>
+      </ul>
+    </article>
+    <article class="call">
+      <h3><i></i>Your call</h3>
+      <p>These may matter to you, so nothing is ticked.</p>
+      <ul>
+        <li><b>Very large files</b>Nothing fills a phone faster.</li>
+        <li><b>Old WhatsApp files</b>Videos, pictures and sound from more than a year ago. Documents are not among them.</li>
+        <li><b>Exact copies</b>Every byte was compared. One of each always stays.</li>
+        <li><b>Old downloads</b>Files in your Download folder, dated more than six months ago.</li>
+        <li><b>Old screenshots</b>Taken more than a year ago.</li>
+        <li><b>Folders of removed apps</b>The app is gone, but its folder holds files that may be yours: pictures, notes, documents, or something Eutaxia does not know.</li>
+        <li><b>Other installers</b>Their app is not on your phone in this version, or Eutaxia cannot tell.</li>
+        <li><b>Already in a recycle bin</b>You deleted these before, but they still take room.</li>
+      </ul>
+    </article>
+    <article class="keep">
+      <h3><i></i>Keep</h3>
+      <p>Shown, so you know where the space goes. Nothing here can be deleted.</p>
+      <ul>
+        <li><b>Photos, songs and documents</b>They are yours, and nothing says that they should go.</li>
+        <li><b>Chat backups</b>Without them, your chats cannot be restored from this phone.</li>
+        <li><b>Records kept by apps</b>Lists and settings, such as trash_database. Without them an app may forget things.</li>
+        <li><b>Files your apps are using</b>Offline music, maps, stickers and the like.</li>
+        <li><b>.nomedia files</b>Empty files with a job: they keep the pictures of apps out of your gallery.</li>
+        <li><b>Apps and Android</b>Your phone runs on them.</li>
+        <li><b>Files I do not know</b>Eutaxia says so, and leaves them alone.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section class="month">
+  <div class="wrap">
+    <div>
+      <h2>Nothing leaves at once</h2>
+      <p>What you delete waits for 30 days in a holding folder, with its old place written down. Until then one button brings everything back. If you need the space today, you can free it at once; the app asks twice.</p>
+    </div>
+    <ol id="days" aria-label="Thirty days, one tile for each"></ol>
+  </div>
+</section>
+
+<section class="more">
+  <div class="wrap">
+    <h2>Made for someone who is not technical</h2>
+    <dl>
+      <div><dt>A tap shows you the place</dt><dd>Open any file, or the folder it lies in, before you decide.</dd></div>
+      <div><dt>It leads you where Android says no</dt><dd>Some space can only be cleared in each app’s own settings. Eutaxia opens the right page and says which button to press, and which one never to press.</dd></div>
+      <div><dt>One reminder, if you want it</dt><dd>At most once a month, and only when there is something to tidy.</dd></div>
+      <div><dt>Three languages</dt><dd>English, French and Arabic, from one button at the top.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="proof">
+  <div class="wrap">
+    <h2>Check it</h2>
+    <ul>
+      <li><b>Your files cannot leave.</b> Android warns that this app can manage all files, and it must, to do its work. But its <a href="https://github.com/MT24Learning/eutaxia/blob/main/app/src/main/AndroidManifest.xml">manifest</a> does not ask for the internet permission, so Android gives it no network.</li>
+      <li><b>The rules are open.</b> What counts as safe is decided in <a href="https://github.com/MT24Learning/eutaxia/blob/main/app/src/main/java/io/github/mt24learning/eutaxia/Scan.java">one file</a>, and the tests run it on a made-up phone.</li>
+      <li><b>It says when it does not know.</b> Files it cannot recognise are listed under Keep, and left alone.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="install" id="install">
+  <div class="wrap">
+    <div>
+      <h2>Put it on your phone</h2>
+      <ol>
+        <li>Download the file on your phone and open it.</li>
+        <li>Android asks whether your browser may install apps. Allow it, then tap Install.</li>
+        <li>Open Eutaxia and allow access to files. The first look takes a moment.</li>
+      </ol>
+      <a class="button first" href="download/Eutaxia-1.1.apk" download>Download Eutaxia 1.1</a>
+      <div class="scan"><svg role="img" aria-label="QR code of this page" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 39 39"><path fill="#fff" d="M0 0h39v39h-39z"/><path stroke="#061127" d="M3 3.5h7m2 0h1m1 0h3m2 0h6m1 0h1m2 0h7m-33 1h1m5 0h1m4 0h1m1 0h5m3 0h1m2 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h3m1 0h2m1 0h1m1 0h6m3 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h3m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m4 0h1m1 0h1m2 0h1m2 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h4m1 0h5m2 0h3m1 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h3m3 0h2m5 0h2m-23 1h1m1 0h5m2 0h1m1 0h3m1 0h1m1 0h1m4 0h1m1 0h1m1 0h5m-26 1h1m3 0h3m4 0h1m1 0h2m3 0h1m2 0h2m1 0h4m-30 1h1m1 0h3m2 0h3m2 0h1m2 0h1m1 0h3m1 0h3m1 0h1m1 0h2m-31 1h2m2 0h1m1 0h1m3 0h2m1 0h1m1 0h1m2 0h3m3 0h2m1 0h4m-31 1h1m1 0h1m2 0h1m1 0h3m7 0h1m3 0h1m4 0h3m1 0h1m-32 1h5m5 0h3m1 0h4m2 0h2m1 0h1m2 0h2m1 0h4m-31 1h1m3 0h1m1 0h1m1 0h5m3 0h2m1 0h1m3 0h2m3 0h2m-32 1h2m1 0h1m4 0h1m1 0h1m1 0h3m1 0h1m2 0h9m1 0h2m-28 1h1m2 0h1m1 0h4m1 0h2m2 0h1m1 0h1m2 0h1m2 0h1m1 0h2m3 0h1m-33 1h5m2 0h2m3 0h2m3 0h1m1 0h2m1 0h3m1 0h2m1 0h4m-32 1h1m1 0h5m2 0h1m1 0h1m2 0h1m1 0h1m3 0h2m1 0h1m2 0h2m1 0h2m-31 1h1m2 0h2m1 0h1m1 0h4m1 0h1m2 0h5m1 0h9m-30 1h2m1 0h4m2 0h2m1 0h3m2 0h3m3 0h1m1 0h3m1 0h1m-32 1h2m1 0h1m1 0h1m2 0h1m3 0h2m1 0h1m2 0h1m2 0h1m1 0h1m2 0h1m3 0h1m1 0h1m-33 1h1m2 0h4m1 0h1m1 0h3m2 0h2m3 0h1m3 0h3m2 0h3m-32 1h1m1 0h1m1 0h1m2 0h1m1 0h1m2 0h1m1 0h2m2 0h1m2 0h1m1 0h1m1 0h1m1 0h6m-33 1h1m4 0h3m4 0h4m1 0h1m4 0h8m1 0h2m-25 1h5m1 0h1m1 0h1m1 0h4m1 0h2m3 0h1m1 0h1m1 0h1m-33 1h7m2 0h1m1 0h6m1 0h1m1 0h2m1 0h2m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m1 0h1m3 0h5m4 0h1m2 0h1m3 0h5m-33 1h1m1 0h3m1 0h1m1 0h3m1 0h1m2 0h1m2 0h2m1 0h1m2 0h6m1 0h2m-33 1h1m1 0h3m1 0h1m1 0h1m5 0h4m2 0h1m3 0h2m2 0h1m3 0h1m-33 1h1m1 0h3m1 0h1m1 0h6m4 0h2m2 0h6m2 0h1m-31 1h1m5 0h1m3 0h2m1 0h2m1 0h1m1 0h4m4 0h1m1 0h3m-31 1h7m1 0h1m1 0h1m3 0h1m1 0h2m1 0h1m2 0h4m1 0h1m3 0h1"/></svg><p>Eutaxia works on phones. If you are reading this on a computer, point your phone’s camera here.</p></div>
+    </div>
+    <dl>
+      <div><dt>Size</dt><dd>198 KB</dd></div>
+      <div><dt>Needs</dt><dd>Android 8 or later</dd></div>
+      <div><dt>Languages</dt><dd>English, French, Arabic</dd></div>
+      <div><dt>Price</dt><dd>Free, MIT licence</dd></div>
+      <div class="sum"><dt>SHA-256 of the file</dt><dd><code>78e319f69fdc1d5511202a99649cbcc3792d30bdeadbda820b783b254fb5db05</code></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer class="close">
+  <div class="wrap">
+    <a href="https://mt24elenkosmos.github.io/"><img src="site/elenkosmos.webp" width="720" height="100" loading="lazy" alt="MT24 Elenkosmos"></a>
+    <ul>
+      <li><a href="https://mt24learning.github.io/anesis/">Anesis</a></li>
+      <li><a href="https://mt24learning.github.io/grapheion/">Grapheion</a></li>
+      <li><a href="https://github.com/MT24Learning/eutaxia">Source code</a></li>
+      <li><a href="mailto:mt24learning.support@gmail.com">mt24learning.support@gmail.com</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

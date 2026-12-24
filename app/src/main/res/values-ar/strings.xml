@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel">ما يحتاج إلى ترتيب</string>
+    <string name="tidy_title">يمكن أن ترحل %1$s من هاتفك</string>
+    <string name="tidy_text">وجد Eutaxia ملفات لن تفتقدها. لا يُحذف شيء إلا بموافقتك.</string>
+    <string name="no_app">لا يوجد تطبيق يستطيع فتحه</string>
+</resources>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Look at the files and move them (the first two are for Android 10 and older). -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="29" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" />
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+    <!-- Know which apps are still on the phone, to recognise what removed ones left behind. -->
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+    <!-- Optional: how much each app keeps in its cache. -->
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+    <!-- Now and then, say that there is something to tidy; and let held files go on their day. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- No internet permission: the app cannot send or fetch anything. -->
+
+    <application
+        android:label="MT24 Eutaxia"
+        android:icon="@mipmap/icon"
+        android:theme="@style/App"
+        android:supportsRtl="true"
+        android:requestLegacyExternalStorage="true"
+        android:allowBackup="false"
+        android:taskAffinity="">
+
+        <!-- WebView sends no usage statistics from this app. -->
+        <meta-data android:name="android.webkit.WebView.MetricsOptOut" android:value="true" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density|fontScale|locale|layoutDirection">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Lets another app show one file that was tapped in the list, and only that one. -->
+        <provider
+            android:name=".OneFile"
+            android:authorities="io.github.mt24learning.eutaxia.file"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+
+        <service
+            android:name=".Watch"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+    </application>
+</manifest>

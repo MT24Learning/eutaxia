@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel">À ranger</string>
+    <string name="tidy_title">%1$s peuvent quitter votre téléphone</string>
+    <string name="tidy_text">Eutaxia a trouvé des fichiers qui ne vous manqueront pas. Rien n’est supprimé sans votre accord.</string>
+    <string name="no_app">Aucune application ne peut l’ouvrir</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sea">#1F5FE3</color>
+    <color name="ink">#0F2F86</color>
+    <style name="App" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/sea</item>
+        <item name="android:colorAccent">@color/sea</item>
+        <item name="android:statusBarColor">@color/sea</item>
+        <item name="android:navigationBarColor">#0F2549</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <string name="channel">Something to tidy</string>
+    <string name="tidy_title">%1$s can leave your phone</string>
+    <string name="tidy_text">Eutaxia found files you will not miss. Nothing is deleted until you say so.</string>
+    <string name="no_app">No app on this phone can open it</string>
+</resources>
