@@ -4,7 +4,7 @@ An Android app that finds the files a phone can do without. It says in plain wor
 
 **Page, with the real app to try on a made-up phone:** https://mt24learning.github.io/eutaxia/
 
-![Eutaxia on a phone, beside the words: What is filling your phone?](site/og-image.png)
+![Eutaxia as a planet of blue tiles, with thirty tiles in orbit, one for each day a deleted file is held](site/cover.jpg)
 
 *Eutaxia* (εὐταξία) is Greek for good order.
 
